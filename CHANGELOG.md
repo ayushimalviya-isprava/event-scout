@@ -1,5 +1,52 @@
 # Event Scout — Changelog
 
+## Refresh — 2026-11-22 (3-day pipeline: 3 past removed, 1 rolled forward, 2 confidence upgrades, 1 new)
+Window: Nov 2026 → Nov 2027. Set 59 → **57**; verified (Confirmed/Likely) 46 → **45**. Four verified entries
+were lost: 3 past editions, plus Cerebral Valley moving to Predicted. Three were gained: GEF Confirmed, FII
+Likely, EarthX Likely. No `grok-leads.json` (XAI_API_KEY unset).
+All verification this run was done inline or with a foreground fetch agent; no background agents.
+
+**Removed: past editions (3).** Anyone who starred them will no longer see them:
+- `semafor-svw-2026`: the inaugural edition ran mid-Nov 2026. Semafor's Nov 16 column called it "this week".
+  The exact days were never published. There's no 2027 edition announced, so it isn't re-added.
+- `nareit-reitworld-26` (Nov 16–19, Atlanta): already tracked for 2027 as `nareit-reitworld-27`.
+- `creda-ai-cre-summit-2026` (Nov 18–19, Cambridge MA): no 2027 edition found. CREDA's recurring event is the
+  academic Real Estate Research Symposium (Oct), which is not a fit. **This was a Top-6 shortlist pick.**
+
+**Rolled forward (id kept):**
+- `cerebral-valley`: the Nov 12, 2026 flagship is past. The id now points to the **Nov 2027 flagship,
+  Predicted ~Nov 11 (TBA)**. Stars stay attached. Removed from the shortlist (a year out).
+
+**Confidence upgrades / dates moved:**
+- `gef-27`: Predicted ~Oct 4–6 → **Confirmed Oct 17–19 2027**. thegeforum.com lists it as the "10th
+  Anniversary Flagship". It moved about two weeks later and now runs next to ULI Fall, Money20/20 and CREtech
+  NY (Oct 18–21). GEF Singapore is Mar 16–17 2027 (not US, not added).
+- `fii-priority-miami-27`: Predicted ~Mar 25–27 → **Likely Mar 31–Apr 2 2027**. The source is a secondary
+  one (Sabq, reporting FII Institute's FII10 dates of Oct 25–28 2027, Riyadh). fii-institute.org blocked
+  automated fetch, so the dates aren't confirmed on the official site yet.
+
+**Corrections / detail:**
+- `upfront-27`: summit.upfront.com now says "back for 2027" in LA, **by invitation only**. Still no date
+  (Likely, ~late Feb).
+
+**New (1):**
+- `earthx-family-office-summit-2027`: EarthX Family Office Summit, **Dallas, April 2027 (days TBA), Likely**
+  (official site). It's by invitation only, for principals with $100M+ AUM or net worth. Tier 3, rating 2.5.
+  It's a real principal room but impact-framed; monitor only.
+
+**Shortlist (Top 6) rebuilt:** TiEcon, iConnections, FII PRIORITY Miami, Milken, IMN RE Family Office West,
+Blueprint. FII and IMN FO West replace CREDA (past) and Cerebral Valley (rolled to Nov 2027).
+
+**Still unannounced (checked again):** TiEcon 2027, AI in Real Estate Summit 2027, Sequoia AI Ascent,
+USISPF Leadership Summit, India Ideas Summit, Founders Forum NA 2027, PERE America 2027.
+Milken May 2–5 2027 was re-confirmed (official 2026 recap report).
+
+**Screened out:** IMN "AI in Real Estate" (NYC, Jun '24/'25; no 2026/27 edition found, IMN format);
+AYU Family Office Summit Miami and Stanford GSB Family Office Forum (Feb 26 2027, alumni-only);
+Art Basel FO/investor side events (BitBasel FO Forum, FOIS dinners: pay-to-play or low signal);
+HousingWire The Gathering (Apr 12–15 2027, Frisco: mortgage/housing, not principals).
+LinkedIn/X scoped searches found nothing verifiable.
+
 ## Refresh — 2026-11-11 (3-day pipeline: 3 past removed, 3 confidence upgrades, corrections, 0 new)
 Window: Nov 2026 → Nov 2027. Set 62 → **59**; verified (Confirmed/Likely) stays at **46**. The three
 removed events were all Confirmed, and three others were upgraded. No `grok-leads.json` (XAI_API_KEY unset).
