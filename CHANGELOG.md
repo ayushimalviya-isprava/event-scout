@@ -1,5 +1,29 @@
 # Event Scout — Changelog
 
+## Refresh — 2026-12-02 (3-day pipeline: 1 new, 0 dates moved, 0 removed)
+Window: Nov 2026 → Nov 2027. Set 57 → **58**; verified (Confirmed/Likely) 45 → **46**.
+No `grok-leads.json` (XAI_API_KEY unset). Nothing has gone past yet: Art Basel MB (Dec 4–6) and Fortune
+Brainstorm AI (Dec 7–8) both happen this week and drop off next run.
+
+**New (1):**
+- `chicago-booth-fo-summit-2027`: Chicago Booth Family Office Summit, **Confirmed May 12–13 2027**.
+  fosummit.chicagobooth.edu has a "Save the Dates" notice for the 3rd annual edition. The venue isn't listed;
+  2026 was at the David Rubenstein Forum. In 2026 it drew 160 attendees from 140+ family offices and was billed
+  as "solicitation-free". Tier 2, rating 3. Access terms for 2027 aren't published. It clashes with ULI Spring
+  (May 11–13) and Bisnow NY AI (~May 12).
+
+**Re-checked, still unannounced:** TiEcon 2027 (tiecon.org shows 2026 only), Upfront 2027 (official site
+mentions 2027 registration but gives no dates), FII PRIORITY Miami (still only Sabq for Mar 31–Apr 2, stays
+Likely), USISPF 2027, Sequoia AI Ascent 2027, Cerebral Valley 2027 flagship, Founders Forum NA 2027,
+PERE America 2027, AI in Real Estate Summit 2027, BxR 2027 (organiser invites "register interest", no date).
+
+**Screened out:** Propy Summit (Miami; no 2027 date, AI + blockchain brokerage-tech, low principal density);
+FHS Living branded-residences forums (Paris/Riyadh, not US); Sentient Futures Summit (Bay Area Mar 12–14
+2027, off-mandate); Open Intelligence Summit (DigitalOcean, developer-oriented); One Way Summit (immigrant
+founders, 2026 edition already past); Founders Forum India (Mumbai Feb 2027, not US, though NDS could attend
+locally). AYU FO Summit Miami, Beverly Hills Super Summit and FOX Palm Beach show up on FINTRX's 2027 list; they
+look like pay-to-play or vendor-led FO events and weren't added. LinkedIn/X scoped searches found nothing verifiable.
+
 ## Refresh — 2026-11-22 (3-day pipeline: 3 past removed, 1 rolled forward, 2 confidence upgrades, 1 new)
 Window: Nov 2026 → Nov 2027. Set 59 → **57**; verified (Confirmed/Likely) 46 → **45**. Four verified entries
 were lost: 3 past editions, plus Cerebral Valley moving to Predicted. Three were gained: GEF Confirmed, FII
